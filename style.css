@@ -1,0 +1,145 @@
+* {
+    margin: 0px;
+}
+
+/* Header */
+header {
+    height: 150px;
+    width: 100%;
+    background: linear-gradient(to bottom right, #1D761C, black, #1D761C);
+    text-align: center;
+}
+
+header h1 {
+    position: relative;
+    top: 25px;
+    color: white;
+}
+
+header img {
+    height: 150px;
+    width: 200px;
+    float: left;
+}
+
+.navigation {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.navigation a,
+p {
+    color: white;
+}
+
+.logo {
+    float: left;
+    width: fit-content;
+}
+
+/* footer */
+footer {
+    height: 110px;
+    width: 100%;
+    background-image: url(/Project_1/img/footer-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.fleft {
+    float: left;
+    position: relative;
+    top: 28px;
+    left: 27pc;
+    font-size: xx-large;
+}
+
+.fright {
+    float: right;
+    position: relative;
+    top: 30px;
+    right: 24pc;
+    color: white;
+}
+
+/* Body */
+body {
+    height: 1200px;
+    width: 100%;
+}
+
+.one {
+    height: 600px;
+    width: 100%;
+    background-image: url(https://cdn.marvel.com/content/2x/avengers-doomsday-d23-2026-poster-trailer-article-card.webp);
+    /* background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+.one h1 {
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+
+.two {
+    height: 600px;
+    width: 100%;
+}
+
+.sec1 {
+    height: 300px;
+    width: 100%;
+    background: linear-gradient(to bottom right, #1D761C, silver, #1D761C);
+}
+
+.sec1 img {
+    height: 300px;
+    width: 400px;
+    float: left;
+}
+
+.sec2 {
+    height: 300px;
+    width: 100%;
+    background: linear-gradient(to top, black, #1D761C, silver);
+}
+
+.sec1 h3,
+.sec2 h3 {
+    text-align: center;
+    position: relative;
+    top: 100px;
+}
+
+.sec2 img {
+    float: right;
+    height: 300px;
+    width: 400px;
+    ;
+}
+
+/* About */
+.about {
+    height: 1000px;
+    width: 100%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGIrFZzHJKDWfOjnMNCr1bbj8OVbSoJbK_rPX8QwyuKqHGeSGBNUdlEBQ&s=10);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.ig2,
+.ig2 {
+    height: 500px;
+    width: 100%;
+}
+
+.about img{
+    width: 500px;
+    height: 500px;
+}
