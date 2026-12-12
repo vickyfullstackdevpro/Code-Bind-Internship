@@ -139,7 +139,171 @@ body {
     width: 100%;
 }
 
-.about img{
+.about img {
     width: 500px;
     height: 500px;
+}
+
+/* Task 1*/
+.content {
+    height: 1000px;
+    width: 100%;
+    background-image: url(https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/marvel-studios-avengers-doomsday-logo-glows-green.jpg?w=1600&h=900&fit=crop);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.content h1,
+.para {
+    padding-top: 10px;
+    color: burlywood;
+}
+
+.content img {
+    height: 400px;
+    width: 400px;
+    border-radius: 10px
+}
+
+/* contact */
+.contact {
+    height: 2032px;
+    width: 100%;
+}
+
+.contact h1 {
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+
+.slm,
+.cbe,
+.chn,
+.erd {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(to bottom right, black, #1D761C, black);
+    color: white;
+}
+
+.slm iframe,
+.cbe iframe,
+.chn iframe,
+.erd iframe {
+    border-radius: 15px;
+}
+
+.social a {
+    color: white;
+}
+
+.line {
+    height: 400px;
+    width: 2px;
+    background-color: white;
+}
+
+/* Table */
+.tab {
+    height: 1600px;
+    width: 100%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDz9CVmjzH7JcpK8vAOPhyw6bcCMXw2-FKGyl70sfwydifdU-SZF1TYnc&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.tab table {
+    margin: auto;
+    border-collapse: collapse;
+    height: 400px;
+    width: 1000px;
+    background-color: white;
+}
+
+.tab h1 {
+    text-align: center;
+    color: red;
+    padding: 20px;
+}
+.tab th {
+    background-color: black;
+    color: white;
+}
+
+.tab td {
+    text-align: center;
+}
+
+.tab tr:nth-child(even) {
+    background-color: pink;
+    color: black;
+}
+
+.tab td:hover{
+    background-color: black;
+    color: white;
+}
+
+/* Service */
+.service {
+    background-image: url(https://images.seeklogo.com/logo-png/68/1/avengers-doomsday-logo-png_seeklogo-682968.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.service table {
+    margin: auto;
+}
+.service p {
+    color: black;
+}
+
+.service h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.dmimg{
+    height: 700px;
+    width: 100%;
+    background-image:url(https://images.seeklogo.com/logo-png/68/1/avengers-doomsday-logo-png_seeklogo-682968.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Register */
+.register {
+    height: 700px;
+    width: 100%;
+    background-color: #1D761C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register form {
+    background-color: silver;
+    padding: 50px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.register form input, .register form button{
+    width: 200px;
+    height: 20px;
+}
+.register form input[type="radio"] {
+    width: 25px;
+    height: 15px;
 }
